@@ -44,11 +44,16 @@ export default function EventGallery({ event, autoScrollMs = 4500 }) {
 
   return (
     <div className="overflow-hidden rounded-2xl border border-slate-200/70 bg-white shadow-sm">
-      <div className="relative aspect-[21/9] w-full bg-slate-100">
+      <div className="relative flex aspect-[21/9] w-full items-center justify-center bg-slate-100">
         {active.type === "video" ? (
-          <VideoEmbed url={active.url} title={active.title} className="h-full rounded-none" />
+          <VideoEmbed url={active.url} title={active.title} className="h-full w-full rounded-none" />
         ) : (
-          <img src={active.src} alt="" className="h-full w-full object-cover transition-opacity duration-500" loading="lazy" />
+          <img
+            src={active.src}
+            alt=""
+            className="max-h-full max-w-full object-contain transition-opacity duration-500"
+            loading="lazy"
+          />
         )}
       </div>
       {slides.length > 1 ? (

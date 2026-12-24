@@ -6,6 +6,29 @@
   "defaultRegistrationFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLScc_2_J036y7LkwTtWIyOrFsszfZZDpM9IZPCBuP59oQkpyvw/viewform?embedded=true",
   "ongoing": [
     {
+      "id": "tmh-ima-case-conceptualisation",
+      "slug": "innovative-mindful-academy-case-conceptualisation",
+      "title": "Innovative Mindful Academy — The Art of Case Conceptualisation",
+      "date": "2027-01-27",
+      "time": "7:00 PM - 9:00 PM IST (Wednesdays, 8 weeks)",
+      "mode": "Online",
+      "location": "Zoom",
+      "summary": "An 8-week online certificate course from The Mindful Heart and Innovation School — for therapists who want case conceptualisation to feel less like theory and more like something you can actually use in the room.",
+      "description": "Innovative Mindful Academy is a training space we’ve built together — Mary Ann from The Innovation School and Srinidhi from The Mindful Heart. We kept hearing the same thing from students and early-career therapists: you learn the models in class, but sitting with a real client is a different story. This course is our way of closing a bit of that gap — with teaching that’s practical, experiential, and grounded in what actually shows up in session.\n\nCase conceptualisation isn’t new. Our field has been wrestling with how to understand distress and plan care for a long time. But when someone walks into your therapy room, their story is rarely neat. It can feel like a whole ocean of experiences — easy to get lost in. Conceptualisation is a bit like a north star: it helps you gather what you’re hearing, make sense of it through the lens you work from (whether that’s humanistic, psychodynamic, CBT, DBT, ACT, or something else), and move toward goals that fit that person — not just the textbook.\n\nOver eight Wednesday evenings, we’ll work in two broad arcs. First, we’ll revisit the counselling microskills that help you stay with clients and hear more than what’s on the surface — questioning, summarising, paraphrasing, reflecting feeling and meaning, and tools like immediacy, confrontation, probing, and focusing. Then we’ll move into case formulation and thinking through practice with neurodivergent clients — with trainers who bring different corners of the work into the room.\n\nWe’d love to have you if you’re a postgrad psychology student or recent graduate, an early-career therapist, someone returning to practice after a break, or a practising clinician who wants to sharpen this piece of your craft.\n\nThe course starts on 27 January 2027, 7:00–9:00 PM IST every Wednesday, online on Zoom. Can’t make a live session? Recordings stay up for two weeks. Fee is ₹3,500 per person — ₹3,000 each if you sign up as a group of three. Complete the assessment and attend at least 70% of sessions, and you’ll receive a certificate.\n\nQuestions before you register? Reach out — we’re happy to talk it through. Download the brochure below for the full breakdown, trainers, and week-by-week outline.",
+      "registrationFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLScWAuIE9SlvJ5Yn6-JJ31hcfpa_0Najvysg-erHJYLl-EJwiw/viewform?embedded=true",
+      "template": "featured",
+      "poster": "/images/events/innovative-mindful-academy-case-conceptualisation.jpg",
+      "image": "/images/events/innovative-mindful-academy-case-conceptualisation.jpg",
+      "brochure": {
+        "title": "Innovative Mindful Academy brochure",
+        "summary": "Trainers, what each week covers, fees, and how to join.",
+        "file": "/pdfs/ima-case-conceptualisation-brochure.pdf"
+      },
+      "videos": [],
+      "ctaLabel": "Register",
+      "ctaUrl": "https://forms.gle/KWV7m5j4Y91ZGHKA9"
+    },
+    {
       "id": "tmh-internship-01",
       "slug": "internship-program",
       "title": "Internship Program — Deeper Dive",

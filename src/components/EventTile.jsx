@@ -11,9 +11,9 @@ export default function EventTile({ event, onRegister }) {
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm">
       <div className="grid min-h-[280px] md:grid-cols-2">
-        <div className="relative min-h-[220px] bg-brand-rose/10 md:min-h-[280px]">
+        <div className="flex min-h-[220px] items-center justify-center bg-brand-rose/10 p-3 md:min-h-[280px]">
           {poster ? (
-            <img src={poster} alt="" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+            <img src={poster} alt="" className="max-h-full max-w-full object-contain" loading="lazy" />
           ) : (
             <div className="flex h-full min-h-[220px] items-center justify-center text-sm text-slate-500 md:min-h-[280px]">Event poster</div>
           )}
