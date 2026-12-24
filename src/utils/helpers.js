@@ -114,3 +114,15 @@ export function normalizeBlogAuthor(author) {
 export function scrollToBooking() {
   window.location.assign("/book");
 }
+
+/** Short, descriptive alt text for content images */
+export function imageAlt(...parts) {
+  const text = parts
+    .flat()
+    .filter(Boolean)
+    .join(" — ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!text) return "The Mindful Heart";
+  return text.length <= 140 ? text : `${text.slice(0, 137).trim()}…`;
+}

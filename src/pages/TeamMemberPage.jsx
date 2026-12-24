@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import Breadcrumbs from "../components/Breadcrumbs";
 import TeamMemberProfile from "../components/TeamMemberProfile";
@@ -15,15 +14,6 @@ export default function TeamMemberPage() {
   const { team, siteData } = useSiteData();
   const member = findMemberBySlug(team, slug);
   const teamLabel = siteData?.team?.breadcrumbLabel ?? "Team";
-
-  useEffect(() => {
-    if (member?.name) {
-      document.title = `${member.name} | The Mindful Heart`;
-    }
-    return () => {
-      document.title = "The Mindful Heart";
-    };
-  }, [member?.name]);
 
   if (!member) {
     return (

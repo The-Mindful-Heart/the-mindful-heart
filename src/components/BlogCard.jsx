@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { formatBlogShortDate, normalizeBlogAuthor } from "../utils/helpers";
+import { formatBlogShortDate, imageAlt, normalizeBlogAuthor } from "../utils/helpers";
 import { getPostSlug } from "../utils/blogSlugs";
 
 function StatIcon({ type }) {
@@ -36,7 +36,7 @@ export default function BlogCard({ post }) {
       <Link to={postHref} className="flex flex-1 flex-col text-left">
         <div className="aspect-[16/10] w-full overflow-hidden bg-slate-100">
           {post.coverImage ? (
-            <img src={post.coverImage} alt="" className="h-full w-full object-cover transition duration-300 hover:scale-[1.02]" loading="lazy" />
+            <img src={post.coverImage} alt={imageAlt(post.title, "Blog cover")} className="h-full w-full object-cover transition duration-300 hover:scale-[1.02]" loading="lazy" />
           ) : (
             <div className="flex h-full items-center justify-center text-sm text-slate-400">No cover image</div>
           )}
@@ -46,7 +46,7 @@ export default function BlogCard({ post }) {
           <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div className="flex min-w-0 items-center gap-2">
               {author.image ? (
-                <img src={author.image} alt="" className="h-9 w-9 shrink-0 rounded-full object-cover" loading="lazy" />
+                <img src={author.image} alt={imageAlt(author.name, "Author photo")} className="h-9 w-9 shrink-0 rounded-full object-cover" loading="lazy" />
               ) : (
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-rose/30 text-xs font-bold text-slate-600">
                   {author.name.slice(0, 1)}

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import SectionHeading from "../components/SectionHeading";
 import ContactBlock from "../components/ContactBlock";
 import Disclaimer from "../components/Disclaimer";
+import HomePromoOverlay from "../components/HomePromoOverlay";
 import { useSiteData } from "../context/SiteDataContext";
 
 export default function HomePage() {
@@ -18,6 +19,7 @@ export default function HomePage() {
             <img
               src={hero.backgroundImage}
               alt=""
+              aria-hidden="true"
               className="absolute inset-0 h-full w-full object-cover opacity-10"
               loading="lazy"
             />
@@ -79,6 +81,7 @@ export default function HomePage() {
       </section>
 
       <Disclaimer config={disclaimer} />
+      <HomePromoOverlay />
     </>
   );
 }

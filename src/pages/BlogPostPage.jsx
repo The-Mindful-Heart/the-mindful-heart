@@ -4,7 +4,7 @@ import Breadcrumbs from "../components/Breadcrumbs";
 import BlogPostContent from "../components/BlogPostContent";
 import { useSiteData } from "../context/SiteDataContext";
 import { findPostBySlug } from "../utils/blogSlugs";
-import { formatBlogShortDate, formatEventDate, normalizeBlogAuthor } from "../utils/helpers";
+import { formatBlogShortDate, formatEventDate, imageAlt, normalizeBlogAuthor } from "../utils/helpers";
 
 export default function BlogPostPage() {
   const { slug } = useParams();
@@ -16,13 +16,8 @@ export default function BlogPostPage() {
   const author = normalizeBlogAuthor(post?.author);
 
   useEffect(() => {
-    if (post?.title) {
-      document.title = `${post.title} | The Mindful Heart`;
-    }
-    return () => {
-      document.title = "The Mindful Heart";
-    };
-  }, [post?.title]);
+    document.getElementById("prerender-article")?.remove();
+  }, [slug]);
 
   useEffect(() => {
     const handleMessage = (event) => {
@@ -71,12 +66,12 @@ export default function BlogPostPage() {
 
         <header className="soft-panel mb-6 overflow-hidden p-0">
           {post.coverImage ? (
-            <img src={post.coverImage} alt="" className="aspect-[21/9] w-full object-cover" loading="lazy" />
+            <img src={post.coverImage} alt={imageAlt(post.title, "Blog cover")} className="aspect-[21/9] w-full object-cover" loading="lazy" />
           ) : null}
           <div className="p-6 sm:p-8">
             <div className="flex flex-wrap items-center gap-3 text-sm text-slate-600">
               {author.image ? (
-                <img src={author.image} alt="" className="h-10 w-10 rounded-full object-cover" />
+                <img src={author.image} alt={imageAlt(author.name, "Author photo")} className="h-10 w-10 rounded-full object-cover" />
               ) : null}
               <span>
                 {author.name ? <span className="font-medium text-slate-800">{author.name}</span> : null}

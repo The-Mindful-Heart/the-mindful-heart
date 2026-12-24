@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { formatEventDate } from "../utils/helpers";
+import { formatEventDate, imageAlt } from "../utils/helpers";
 import { getEventPoster, getEventSlug, getEventSummary, isEventUpcoming } from "../utils/eventSlugs";
 
 export default function EventTile({ event, onRegister }) {
@@ -13,7 +13,7 @@ export default function EventTile({ event, onRegister }) {
       <div className="grid min-h-[280px] md:grid-cols-2">
         <div className="flex min-h-[220px] items-center justify-center bg-brand-rose/10 p-3 md:min-h-[280px]">
           {poster ? (
-            <img src={poster} alt="" className="max-h-full max-w-full object-contain" loading="lazy" />
+            <img src={poster} alt={imageAlt(event.title, "Event poster")} className="max-h-full max-w-full object-contain" loading="lazy" />
           ) : (
             <div className="flex h-full min-h-[220px] items-center justify-center text-sm text-slate-500 md:min-h-[280px]">Event poster</div>
           )}

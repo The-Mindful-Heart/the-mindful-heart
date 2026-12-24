@@ -20,7 +20,7 @@ All site content is driven by JSON config files in `public/config/`. Edit these 
 
 | File | What it controls |
 |------|------------------|
-| `public/config/site.json` | Hero, quote, about, goals, booking form URL, navigation |
+| `public/config/site.json` | Hero, quote, about, goals, booking form URL, navigation, **SEO** (`seo` block), **home promo** (`homePromo`) |
 | `public/config/services.json` | List of services (clickable → booking form) |
 | `public/config/team.json` | Team member bios and photos |
 | `public/config/videos.json` | Video reel (YouTube, Vimeo, Instagram, etc.) |
@@ -41,6 +41,27 @@ All site content is driven by JSON config files in `public/config/`. Edit these 
 Use **site-relative paths** (`/images/...`, `/pdfs/...`) in JSON—not Instagram CDN or Google Drive image links.
 
 Folder guide: see `public/images/README.md`.
+
+### SEO
+
+- **Per-route titles & meta** — `RouteSeo` updates `title`, description, canonical URL, Open Graph, Twitter cards, and JSON-LD (Organization on home; Article / Event / Person on detail pages).
+- **Config** — Edit `site.json` → `seo` (`siteUrl`, defaults, and `pages` for static routes). Event, blog, and team pages pull titles and descriptions from their JSON entries automatically.
+- **Sitemap** — `public/sitemap.xml` is regenerated on every `npm run build` (or run `npm run sitemap` manually). Includes all events, blogs, and team profiles.
+- **robots.txt** — `public/robots.txt` points crawlers at the sitemap.
+
+Google and other JS-capable crawlers will see route-specific metadata after the app loads. **`npm run build`** also runs `scripts/prerender-html.mjs`, which writes one static `index.html` per route under `dist/` (same `<head>` as `RouteSeo`, including Open Graph). Vercel serves those files before the SPA fallback, so link previews and non-JS bots get the right title and meta on first request.
+
+Client-side `RouteSeo` still updates the head when users navigate inside the app.
+
+### Build pipeline (Vercel)
+
+1. `prebuild` → `generate-sitemap.mjs` → `public/sitemap.xml`
+2. `vite build` → `dist/` bundle + base `index.html`
+3. `prerender-html.mjs` → per-route `dist/**/index.html` with injected `<!-- prerender-seo -->` block
+
+No Puppeteer—HTML head injection from the same JSON configs as the live site. Blog routes also embed `<article>` content from `public/blogs/*.html` inside `#prerender-article` (removed when the React blog page mounts).
+
+Additional SEO: descriptive image `alt` text, **FAQPage** JSON-LD on `/services`, **BreadcrumbList** on detail pages, `noindex` for unknown routes and missing slugs, shared `resolveRouteSeo` for client and build.
 
 **Helpers**
 

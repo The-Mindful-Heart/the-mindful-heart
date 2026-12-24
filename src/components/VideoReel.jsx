@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import VideoEmbed from "./VideoEmbed";
 import SectionHeading from "./SectionHeading";
-import { getVideoEmbedInfo, fetchInstagramMeta } from "../utils/helpers";
+import { getVideoEmbedInfo, fetchInstagramMeta, imageAlt } from "../utils/helpers";
 
 export default function VideoReel({ config }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -70,7 +70,7 @@ export default function VideoReel({ config }) {
                       {thumb ? (
                         <img
                           src={thumb}
-                          alt=""
+                          alt={imageAlt(video.title ?? autoMeta?.title, "Video thumbnail")}
                           className="h-full w-full object-cover"
                           loading="lazy"
                         />

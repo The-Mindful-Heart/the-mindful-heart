@@ -2,6 +2,7 @@ import { Outlet } from "react-router-dom";
 import Header from "./Header";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
+import RouteSeo from "./RouteSeo";
 import { useSiteData } from "../context/SiteDataContext";
 
 export default function Layout() {
@@ -21,6 +22,7 @@ export default function Layout() {
         </div>
       </div>
       <ScrollToTop />
+      <RouteSeo />
       <Header site={siteData} />
       <main className="layout-main">
         <Outlet />

@@ -50,7 +50,7 @@ export default function EventGallery({ event, autoScrollMs = 4500 }) {
         ) : (
           <img
             src={active.src}
-            alt=""
+            alt={active.title ?? event?.title ?? "Event image"}
             className="max-h-full max-w-full object-contain transition-opacity duration-500"
             loading="lazy"
           />
@@ -71,7 +71,7 @@ export default function EventGallery({ event, autoScrollMs = 4500 }) {
                 }`}
               >
                 {thumb ? (
-                  <img src={thumb} alt="" className="h-full w-full object-cover" />
+                  <img src={thumb} alt={slide.title ?? event?.title ?? "Gallery thumbnail"} className="h-full w-full object-cover" />
                 ) : (
                   <span className="flex h-full w-full items-center justify-center bg-slate-800 text-xs text-white">▶</span>
                 )}

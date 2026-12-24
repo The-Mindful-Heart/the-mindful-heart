@@ -8,6 +8,14 @@
     "durationMs": 2000,
     "gif": "/images/brain-heart-orbit.gif"
   },
+  "homePromo": {
+    "enabled": true,
+    "eventSlug": "innovative-mindful-academy-case-conceptualisation",
+    "eyebrow": "New course · starts 27 Jan 2027",
+    "ctaLabel": "View course details",
+    "dismissStorageKey": "tmh-dismiss-ima-case-conceptualisation-2027",
+    "requireUpcoming": true
+  },
   "hero": {
     "badge": "The Mindful Heart",
     "title": "Clinical psychology",
@@ -124,6 +132,49 @@
       "Saturday: 9:00 AM to 1:30 PM",
       "Sunday: Closed"
     ]
+  },
+  "seo": {
+    "siteUrl": "https://themindfulheart.in",
+    "siteName": "The Mindful Heart",
+    "locale": "en_IN",
+    "defaultTitle": "The Mindful Heart | Clinical Psychology & Psychotherapy in Chennai",
+    "defaultDescription": "Compassionate psychotherapy for adolescents and adults in Chennai and online — individual therapy, assessments, workshops, and community mental health programs.",
+    "defaultImage": "/images/hero/psychotherapy.jpg",
+    "twitterSite": "@the_mindfulheart",
+    "pages": {
+      "/": {
+        "title": "The Mindful Heart | Clinical Psychology & Psychotherapy in Chennai",
+        "description": "When life feels heavy or lonely, therapy can be a steady place to breathe and begin again. Inclusive, trauma-informed care in Chennai and online."
+      },
+      "/our-story": {
+        "title": "Our Story | The Mindful Heart",
+        "description": "How The Mindful Heart began — a psychotherapy practice rooted in compassion, accessibility, and relational care in Chennai."
+      },
+      "/services": {
+        "title": "Services | The Mindful Heart",
+        "description": "Individual therapy, psychological assessments, workshops, internships, and therapist peer spaces — online and in person in Chennai."
+      },
+      "/team": {
+        "title": "Our Team | The Mindful Heart",
+        "description": "Meet the clinicians at The Mindful Heart — licensed psychologists and psychotherapists serving Chennai and online clients."
+      },
+      "/resources": {
+        "title": "Resources | The Mindful Heart",
+        "description": "Free psychoeducational handouts and downloads from The Mindful Heart."
+      },
+      "/events": {
+        "title": "Events & Workshops | The Mindful Heart",
+        "description": "Community workshops, training programs, and experiential mental health events in Chennai and online."
+      },
+      "/blogs": {
+        "title": "Blog | The Mindful Heart",
+        "description": "Articles and reflections on therapy, mental health, and community wellbeing from The Mindful Heart team."
+      },
+      "/book": {
+        "title": "Book a Session | The Mindful Heart",
+        "description": "Request an appointment with The Mindful Heart. We'll help match you with the right therapist and approach."
+      }
+    }
   },
   "navigation": [
     { "label": "Our Story", "href": "/our-story" },

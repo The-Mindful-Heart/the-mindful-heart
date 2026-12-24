@@ -18,15 +18,6 @@ export default function EventDetailPage() {
   const formUrl = event ? getEventRegistrationFormUrl(event, events) : null;
   const details = event ? getEventDetails(event) : "";
 
-  useEffect(() => {
-    if (event?.title) {
-      document.title = `${event.title} | The Mindful Heart`;
-    }
-    return () => {
-      document.title = "The Mindful Heart";
-    };
-  }, [event?.title]);
-
   if (!event) {
     return (
       <section className="bg-brand-rose/10 py-12">
